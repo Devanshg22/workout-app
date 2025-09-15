@@ -1,0 +1,14 @@
+i.exercise-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 34px;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 24px;
+}
+@media (max-width: 650px) {
+  .exercise-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

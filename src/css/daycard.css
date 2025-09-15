@@ -1,0 +1,130 @@
+/* .zomato-day-card {
+  width: 320px;
+  min-height: 240px;
+  border-radius: 20px;
+  box-shadow: 0 3px 18px #d6e1f7;
+  margin: 18px;
+  background: #fff;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.zomato-day-card:hover, .zomato-day-card:focus {
+  box-shadow: 0 6px 32px #aec4f9;
+  transform: scale(1.04);
+  outline: none;
+}
+
+.day-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.day-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.day-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  background: linear-gradient(to top, rgba(32,54,96,0.7) 80%, transparent 100%);
+  padding: 12px 16px 7px 16px;
+  font-weight: bold;
+  font-size: 1.15rem;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.day-title {
+  padding: 16px 18px 12px 18px;
+  font-size: 1.55rem;
+  font-weight: bold;
+  color: #203660;
+  letter-spacing: 1px;
+  text-align: left;
+} */
+
+
+.zomato-day-card {
+  width: 312px;
+  min-height: 242px;
+  border-radius: 24px;
+  box-shadow: 0 8px 22px #18181b70;
+  margin: 18px;
+  background: #23232a;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.22s, transform 0.16s, background 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 1px solid #2c3035;
+}
+
+.zomato-day-card:hover, .zomato-day-card:focus {
+  box-shadow: 0 18px 32px #202025d7;
+  background: #19191e;
+  transform: scale(1.035);
+  outline: none;
+}
+
+.day-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.day-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.78) contrast(1.05);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+.day-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  color: #f6f2ff;
+  background: linear-gradient(to top, #131317e3 80%, transparent 100%);
+  padding: 13px 21px 10px 20px;
+  font-weight: 600;
+  font-size: 1.07rem;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  box-shadow: 0 3px 22px #16161c50;
+}
+
+.day-title {
+  padding: 20px 18px 18px 26px;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #fafafb;
+  letter-spacing: 1px;
+  text-align: left;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  background: #212126;
+}
+
+@media (max-width: 700px) {
+  .zomato-day-card {
+    width: 90vw !important;
+    min-height: auto;
+  }
+}

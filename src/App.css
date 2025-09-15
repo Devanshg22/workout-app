@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #1c1c23, #292930 100%);
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  color: #edeff3;
+}
+
+.app-container {
+  max-width: 1150px;
+  margin: 48px auto;
+  padding: 40px;
+  background: rgba(33, 33, 37, 0.88);
+  border-radius: 32px;
+  box-shadow: 0 12px 36px #16161899;
+}
+
+/* Day card grid */
+.day-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 38px;
+  justify-content: center;
+  padding: 36px 0 0 0;
+}
+
+/* Back button */
+.back-btn {
+  background: #202027;
+  color: #f4f4fa;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 30px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 28px #16161c60;
+  cursor: pointer;
+  transition: background 0.23s;
+  letter-spacing: 0.5px;
+}
+.back-btn:hover {
+  background: #303038;
+}
+
+/* Heading */
+.selected-day-heading {
+  font-size: 2.18rem;
+  font-weight: 700;
+  color: #f6f7fb;
+  letter-spacing: 1px;
+  margin-bottom: 28px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .app-container {
+    padding: 32px 20px;
+  }
+
+  .selected-day-heading {
+    font-size: 1.8rem;
+    margin-bottom: 28px;
+  }
+
+  .back-btn {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-bottom: 24px;
+    width: 100%;
+    padding: 14px 0;
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+
+  .day-cards-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
